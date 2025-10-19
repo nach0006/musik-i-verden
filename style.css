@@ -1,0 +1,553 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* COLOURS
+background: #FAFAF6
+light-blue: #54B8C7
+dark-blue: #207986
+*/
+
+body {
+  background-color: #fafaf6;
+}
+
+/*************** tekst ***************/
+h1 {
+  font-family: stay_peach;
+  font-size: 5.7rem;
+  color: #54b8c7;
+  text-shadow: 6px 6px #207986;
+}
+
+@media (min-width: 600px) {
+  h1 {
+    font-size: 6rem;
+    padding: 1rem 2rem 0.5rem;
+    line-height: 2rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  h1 {
+    font-size: 8rem;
+    padding: 1rem 7rem 0.5rem;
+    line-height: 2rem;
+  }
+}
+
+h2 {
+  font-family: stay_peach;
+  text-transform: uppercase;
+  font-size: 2rem;
+  color: white;
+  margin: 0 2rem 0;
+}
+
+p {
+  font-family: carving_soft;
+  color: white;
+  text-align: justify;
+  margin-left: 2rem;
+  margin-right: 2rem;
+  line-height: 1.2rem;
+}
+
+h3 {
+  font-family: sunset_palace;
+  font-size: 3.5rem;
+}
+
+@media (min-width: 600px) {
+  h3 {
+    font-size: 4rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  h3 {
+    font-size: 6rem;
+  }
+}
+
+h4 {
+  color: white;
+  font-size: 1.5rem;
+  font-family: sunset_palace;
+  text-transform: uppercase;
+}
+
+/*************** menu ***************/
+header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 1rem;
+  z-index: 1000; /* ensures it stays above other elements */
+}
+
+.favicon {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+.favicon:hover {
+  transform: scale(1.2);
+}
+
+.menu {
+  background-color: #54b8c7;
+  box-shadow: 3px 5px 0px #207986;
+  border-radius: 20px;
+  display: flex;
+  list-style: none;
+  padding: 0;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+}
+
+.menu li {
+  margin-right: 20px;
+}
+
+.menu li:last-child {
+  margin-right: 0;
+}
+
+.menu a {
+  font-family: sunset_palace;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  display: block;
+  padding: 10px;
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.menu a:hover {
+  color: #207986;
+}
+
+/*************** intro ***************/
+.logo_mobil,
+.logo {
+  padding: 2.5rem;
+}
+
+@media (max-width: 600px) {
+  /*mobil*/
+  .logo {
+    display: none;
+  }
+}
+
+@media (min-width: 600px) {
+  /*computer*/
+  .logo_mobil {
+    display: none;
+  }
+
+  .intro {
+    font-size: 1.2rem;
+    padding-left: 10%;
+    padding-right: 10%;
+    line-height: 1.8;
+  }
+}
+
+@media (min-width: 1200px) {
+  .intro {
+    padding-left: 15%;
+    padding-right: 15%;
+  }
+
+  .intro p {
+    font-size: 1.5rem;
+    line-height: 2rem;
+  }
+}
+
+@media (max-width: 850px) {
+  .text2 {
+    display: none;
+  }
+}
+
+.intro {
+  background-color: #54b8c7;
+  box-sizing: border-box;
+  border-radius: 20px;
+  padding-top: 1.5rem;
+  padding-bottom: 3rem;
+  padding-left: 5%;
+  padding-right: 5%;
+}
+
+.dance_img {
+  margin: 2rem 0 2rem;
+}
+
+.button-container {
+  position: fixed;
+  display: flex;
+  justify-content: flex-end;
+  bottom: 10px;
+  right: 20px;
+  z-index: 1000;
+}
+
+.up {
+  color: #207986;
+  text-decoration: none;
+  font-size: 40px;
+}
+
+.up:hover {
+  transform: scale(1.3);
+}
+
+/*************** musik genrer ***************/
+.musik_genrer {
+  margin: 2rem;
+}
+
+.right {
+  text-align: right;
+  width: 100%;
+  display: inline-block;
+}
+
+@media (min-width: 600px) {
+  .kasse.reggaeton {
+    display: none;
+  }
+  .grid_1-1-1 {
+    padding: 2rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  .grid_1-1-1 {
+    padding: 7rem;
+  }
+}
+
+.kasse {
+  aspect-ratio: 1 / 1; /*square form*/
+  background-color: #54b8c7;
+  box-shadow: 6px 6px 0px #207986;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative; /* video positioned inside box */
+  overflow: hidden; /* hide elements outside box */
+  cursor: pointer;
+  border-radius: 20px;
+  padding: 10px;
+}
+
+/* video fills box and starts hidden */
+.kasse video {
+  position: absolute; /* independent positioning of video */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0; /* video hidden initially */
+  transition: opacity 0.5s ease;
+}
+
+/* text over video */
+.kasse h4 {
+  font-size: clamp(12px, 1vw + 1rem, 2rem);
+  word-wrap: break-word;
+  max-width: 90%; /* ensure text stays inside box */
+  overflow-wrap: break-word;
+  z-index: 1;
+  transition: opacity 0.5s ease;
+}
+
+.kasse:hover h4 {
+  opacity: 0; /*hide text*/
+}
+
+.kasse:hover video {
+  opacity: 1; /*viser videoen*/
+}
+
+/*************** kort ***************/
+.sange {
+  color: #54b8c7;
+  padding: 10rem 2rem 2rem;
+}
+
+@media (min-width: 600px) {
+  .sange {
+    padding-left: 10%;
+    padding-right: 10%;
+  }
+}
+
+.kort {
+  margin: 2rem 0 2rem;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.grid_1 {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+  height: 9rem;
+  width: 25rem;
+  background-color: #54b8c7;
+  border-radius: 20px;
+}
+
+@media (min-width: 768px) {
+  .grid_1 {
+    width: 35rem;
+    height: 12rem;
+    padding: 1rem;
+    font-size: 1.3rem;
+  }
+}
+
+.button_box {
+  margin-top: 1rem;
+}
+
+.button {
+  background-color: #fafaf6;
+  color: #54b8c7;
+  font-family: carving_soft;
+  font-style: italic;
+  padding: 10px 20px;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+  border-radius: 10px;
+}
+
+.button:hover {
+  background-color: #207986;
+}
+
+/*************** koncerter ***************/
+.grid_1-2-1 {
+  background-color: #54b8c7;
+  color: white;
+  border-radius: 20px;
+  padding: 3rem;
+  margin-top: 8rem;
+}
+
+@media (min-width: 600px) {
+  .grid_1-2-1 {
+    padding-left: 10%;
+    padding-right: 10%;
+  }
+}
+
+h3 {
+  margin: 2rem auto;
+}
+
+.koncert {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fafaf6;
+  color: #54b8c7;
+  padding: 0.9rem;
+  margin: 5rem;
+  border-radius: 40px;
+  font-size: 3rem;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.koncert:hover {
+  background-color: #207986;
+}
+
+.logo2 {
+  padding: 8rem 0rem 8rem;
+}
+
+/*************** footer ***************/
+footer {
+  background-color: #54b8c7;
+  border-radius: 20px;
+  padding: 2rem;
+}
+
+footer.p {
+  text-align: justify;
+}
+
+.jord_icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.jord {
+  width: 69px;
+  height: 69px;
+  object-fit: contain;
+}
+
+.jord2 {
+  background-color: #fafaf6;
+  border-radius: 20px;
+}
+
+@media (max-width: 600px) {
+  .jord_icon2 {
+    display: none;
+  }
+}
+
+@media (min-width: 600px) {
+  .jord_icon {
+    display: none;
+  }
+}
+
+/****** icons ******/
+.contact_item,
+.playlist_item {
+  display: flex;
+  align-items: center;
+  margin: 5px 0;
+  padding-left: 2rem;
+}
+
+.contact_item a,
+.playlist_item a {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.contact_item i,
+.playlist_item i {
+  font-size: 20px;
+  color: white;
+}
+
+.contact_item a:hover,
+.playlist_item a:hover {
+  opacity: 0.7;
+}
+
+/*************** fill out form ***************/
+.button_back {
+  position: fixed;
+  top: 10px;
+  left: 20px;
+  color: #207986;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 40px;
+}
+
+.button_back:hover {
+  transform: scale(1.3);
+}
+
+form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.box {
+  width: 80%;
+  margin: 4rem 0 0;
+  padding: 1rem;
+  background-color: #54b8c7;
+  color: white;
+  border-radius: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.skriv {
+  background-color: white;
+  box-shadow: 4px 4px 0px #207986;
+  border-radius: 20px;
+  padding: 0.7rem;
+  color: #54b8c7;
+  text-align: center;
+}
+
+button {
+  font-size: 2rem;
+  color: #fafaf6;
+  background-color: #54b8c7;
+  box-shadow: 4px 4px 0px #207986;
+  border-radius: 50px;
+  padding: 1.2rem;
+  margin-top: 2rem;
+  cursor: pointer;
+}
+
+button:hover {
+  transform: scale(1.2);
+}
+
+@media (min-width: 600px) {
+  form {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    margin: 2rem;
+    justify-items: center;
+  }
+  .box {
+    grid-column: 1/2;
+    margin: 2rem 2rem;
+  }
+
+  button {
+    grid-row: 1/3;
+    grid-column: 2/3;
+  }
+}
+
+.tak {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  margin: 4rem;
+  padding: 1.8rem;
+  background-color: #54b8c7;
+  color: white;
+  border-radius: 20px;
+}

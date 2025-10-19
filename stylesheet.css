@@ -1,0 +1,20 @@
+@font-face {
+  font-family: "stay_peach";
+  src: url("fonts/stay_peach/stay_peach_-_demo_hanscostudio.com-webfont.woff2") format("woff2"), url("fonts/stay_peach/stay_peach_-_demo_hanscostudio.com-webfont.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "sunset_palace";
+  src: url("fonts/sunset_palace/sunsetpalace-webfont.woff2") format("woff2"), url("fonts/sunset_palace/sunsetpalace-webfont.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "carving_soft";
+  src: url("fonts/carving_soft/madecarvingsoftextralight-webfont.woff2") format("woff2"), url("fonts/carving_soft/madecarvingsoftextralight-webfont.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
